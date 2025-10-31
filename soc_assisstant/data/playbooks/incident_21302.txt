@@ -1,0 +1,6 @@
+Attack Type: Malware
+Attack Signature: Known Pattern B
+Severity Level: Medium
+Action Taken: Ignored
+Alerts/Warnings: Alert Triggered
+Malware Indicators: IoC Detected

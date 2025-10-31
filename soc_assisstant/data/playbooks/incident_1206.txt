@@ -1,0 +1,6 @@
+Attack Type: DDoS
+Attack Signature: Known Pattern B
+Severity Level: Low
+Action Taken: Blocked
+Alerts/Warnings: Alert Triggered
+Malware Indicators: None

@@ -1,0 +1,6 @@
+Attack Type: Malware
+Attack Signature: Known Pattern A
+Severity Level: High
+Action Taken: Logged
+Alerts/Warnings: None
+Malware Indicators: None

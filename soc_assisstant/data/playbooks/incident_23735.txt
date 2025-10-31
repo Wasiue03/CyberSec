@@ -1,0 +1,6 @@
+Attack Type: Intrusion
+Attack Signature: Known Pattern B
+Severity Level: High
+Action Taken: Ignored
+Alerts/Warnings: Alert Triggered
+Malware Indicators: IoC Detected

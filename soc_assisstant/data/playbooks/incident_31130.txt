@@ -1,0 +1,6 @@
+Attack Type: Intrusion
+Attack Signature: Known Pattern A
+Severity Level: High
+Action Taken: Blocked
+Alerts/Warnings: None
+Malware Indicators: None

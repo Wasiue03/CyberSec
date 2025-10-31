@@ -1,0 +1,6 @@
+Attack Type: DDoS
+Attack Signature: Known Pattern A
+Severity Level: High
+Action Taken: Logged
+Alerts/Warnings: Alert Triggered
+Malware Indicators: None

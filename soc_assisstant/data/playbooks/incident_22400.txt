@@ -1,0 +1,6 @@
+Attack Type: Malware
+Attack Signature: Known Pattern A
+Severity Level: High
+Action Taken: Blocked
+Alerts/Warnings: Alert Triggered
+Malware Indicators: IoC Detected
